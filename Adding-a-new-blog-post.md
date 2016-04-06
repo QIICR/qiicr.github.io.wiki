@@ -12,3 +12,7 @@ https://github.com/QIICR/qiicr.github.io/blob/master/_data/authors.yml
 
 6 [Check the appearance](https://jekyllrb.com/docs/quickstart/) of your post page with `jekyll serve` (the static content will be under `_site` folder)
 
+7 When done, submit pull request to qiicr.github.org repo
+
+Another tool that might be useful is [prose.io](http://prose.io/) that might simplify the process of editing and checking the page appearance (I have not personally tried this for a real post preparation).
+
