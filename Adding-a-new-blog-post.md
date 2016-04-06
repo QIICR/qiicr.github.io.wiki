@@ -1,0 +1,14 @@
+1 Make a fork of the repository.
+
+2 Add a new entry (if necessary) to `_data/authors.yml`
+
+https://github.com/QIICR/qiicr.github.io/blob/master/_data/authors.yml
+
+3 Create a new file under `_posts`, file name should include date such as in `2016-01-19-hello-world.md`.
+
+4 Pick a layout. See examples of posts that use [page](https://raw.githubusercontent.com/QIICR/qiicr.github.io/master/_posts/2016-01-19-hello-world.md) and [video](https://raw.githubusercontent.com/QIICR/qiicr.github.io/master/_posts/2016-02-05-Slicer-Brainlab.md) layouts. More layouts are in https://github.com/QIICR/qiicr.github.io/tree/master/_layouts.
+
+5 Use [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) to format your post (other formatting options are available too, I think)
+
+6 [Check the appearance](https://jekyllrb.com/docs/quickstart/) of your post page with `jekyll serve` (the static content will be under `_site` folder)
+
